@@ -1,6 +1,6 @@
 # Intern ID: CITS1347
 
-## 🚀 IoT Anomaly Detection System
+# 🚀 IoT Anomaly Detection System
 
 A production-ready multi-algorithm anomaly detection system for IoT sensor data using ensemble voting. Combines **Isolation Forest**, **Local Outlier Factor (LOF)**, and a **Deep Autoencoder** for robust anomaly detection.
 
