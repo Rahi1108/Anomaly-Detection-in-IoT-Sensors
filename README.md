@@ -388,18 +388,6 @@ streamlit run app/app.py
 
 ---
 
-## 🚀 Next Steps
-
-After successfully running this project:
-
-1. **Understand the algorithms**: Read the algorithm explanations above
-2. **Modify parameters**: Try different contamination rates or n_neighbors in the notebook
-3. **Add more features**: Include additional sensor data or rolling statistics
-4. **Deploy to cloud**: Use Streamlit Cloud for free hosting
-5. **Real-time inference**: Connect live sensor data to the dashboard
-
----
-
 ## 📚 References
 
 - [Isolation Forest Paper](https://cs.anu.edu.au/wp-content/uploads/2012/11/14-649.pdf)
@@ -407,12 +395,6 @@ After successfully running this project:
 - [Autoencoder Anomaly Detection](https://www.tensorflow.org/tutorials/generative/autoencoder)
 - [Kaggle Dataset](https://www.kaggle.com/datasets/garystafford/environmental-sensor-data-132k)
 - [Streamlit Documentation](https://docs.streamlit.io/)
-
----
-
-## 📄 License
-
-This project is open source and available under the MIT License.
 
 ---
 
